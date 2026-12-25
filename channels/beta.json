@@ -1,35 +1,35 @@
 {
-  "version": "0.19.0-beta.9",
+  "version": "0.19.0-beta.10",
   "notes": "Voir l'historique du projet pour le détail des changements.",
-  "pub_date": "2026-12-24T00:15:19.000Z",
+  "pub_date": "2026-12-25T12:07:15.000Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQThXczNJUlB0K3lnOThFQ1gvREpBK0RTbS9LS3J4SEZoUWkwbUNwUGdCZ1J0YjlhT3BOUXF4d21PTUpQZ2hrYXkrR1JMVEJpWnAvcjVFRzI5LzIrbjRwNkEvcEFXZkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDcwODU0CWZpbGU6Um9tTSBMYXVuY2hlcl8wLjE5LjAtYmV0YS45X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE5LjAtYmV0YS45CnVtU0xZNkZCenZKbTg4a2QvNG5xN3h5eCt6T21lSzVsZHhSaWhudDFBamdxR242NXMzUFJuLzlLRkNQcGRnUUFxN1M2elBRaDQxTlpUZWNXVTgyWER3PT0K",
-      "url": "https://github.com/sk1h4ck/romm-launcher-releases/releases/download/v0.19.0-beta.9/RomM.Launcher_0.19.0-beta.9_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQThXczNJUlB0KzFkVis1dXVhRFlFWGJQcDVIZ1o0NWtubUJVQUIyR0tLdndWRGg4ZzdjU0haMGlzN1l6b241dndYcExKZktaTkFOYzhGQjY0dVJZbWkwdmlibXVBYlFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTk5OTg2CWZpbGU6Um9tTSBMYXVuY2hlcl8wLjE5LjAtYmV0YS4xMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xOS4wLWJldGEuMTAKVlpLYkt6bmVaUk5oaHQ0a28vSFpLL3E1d1dHaVlwSWUwSlhMWGxPcEp3aStIbkZSUTFFd2VLWm5qeEhzbUUwQmoyNmdEYkpMUjNJbW00aEZ3QXNoQXc9PQo=",
+      "url": "https://github.com/sk1h4ck/romm-launcher-releases/releases/download/v0.19.0-beta.10/RomM.Launcher_0.19.0-beta.10_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQThXczNJUlB0K3lnOThFQ1gvREpBK0RTbS9LS3J4SEZoUWkwbUNwUGdCZ1J0YjlhT3BOUXF4d21PTUpQZ2hrYXkrR1JMVEJpWnAvcjVFRzI5LzIrbjRwNkEvcEFXZkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDcwODU0CWZpbGU6Um9tTSBMYXVuY2hlcl8wLjE5LjAtYmV0YS45X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE5LjAtYmV0YS45CnVtU0xZNkZCenZKbTg4a2QvNG5xN3h5eCt6T21lSzVsZHhSaWhudDFBamdxR242NXMzUFJuLzlLRkNQcGRnUUFxN1M2elBRaDQxTlpUZWNXVTgyWER3PT0K",
-      "url": "https://github.com/sk1h4ck/romm-launcher-releases/releases/download/v0.19.0-beta.9/RomM.Launcher_0.19.0-beta.9_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQThXczNJUlB0KzFkVis1dXVhRFlFWGJQcDVIZ1o0NWtubUJVQUIyR0tLdndWRGg4ZzdjU0haMGlzN1l6b241dndYcExKZktaTkFOYzhGQjY0dVJZbWkwdmlibXVBYlFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTk5OTg2CWZpbGU6Um9tTSBMYXVuY2hlcl8wLjE5LjAtYmV0YS4xMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xOS4wLWJldGEuMTAKVlpLYkt6bmVaUk5oaHQ0a28vSFpLL3E1d1dHaVlwSWUwSlhMWGxPcEp3aStIbkZSUTFFd2VLWm5qeEhzbUUwQmoyNmdEYkpMUjNJbW00aEZ3QXNoQXc9PQo=",
+      "url": "https://github.com/sk1h4ck/romm-launcher-releases/releases/download/v0.19.0-beta.10/RomM.Launcher_0.19.0-beta.10_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQThXczNJUlB0Ky8xYUJRNUV1UUpUK0VNTTJ5VUFMUGZPeHJBR1EvWlkrS1Y2U3ljOHdGRjRhSTU2ZmUwWGhzajloMjFOU3hxKzhhOXUxQW9oRnFxU0RQVEtBSFdTbkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDcwMTg4CWZpbGU6Um9tTSBMYXVuY2hlci5hcHAudGFyLmd6CXZlcnNpb246MC4xOS4wLWJldGEuOQp2enZpNUpXeE5UZmFOMjhDdmZPdnY5WVhWaHMrakhIZWdiSVpmcFZjTzJwSXpFZ3lSdVRyM0xKU1NNUUFjRWQwMTFGbXB6akE1V3JWaVpBWHd6V0hDUT09Cg==",
-      "url": "https://github.com/sk1h4ck/romm-launcher-releases/releases/download/v0.19.0-beta.9/RomM.Launcher_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQThXczNJUlB0KzRFSFRJaFJUYS9yTHRxQkozcGlWOUpCSTZvZ1pTZzY0U0ZPTldlMzZWOGVHTVY1S0pxcGZYQ0w3Q09TcVlhNlNZd2VNOUUydjkwMUZiYyt2SU5MOXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTk5NTEyCWZpbGU6Um9tTSBMYXVuY2hlci5hcHAudGFyLmd6CXZlcnNpb246MC4xOS4wLWJldGEuMTAKaWt2R0s0R0l3Vll3ODdCVWY4UHdwL3EvdDd2M2QrTDYzSmFGMmJjaWROOVFOdU4reVYrQ1hZSktJVEoxUmZ0Q1hkTnM0QnJnQTd0UkJxdncva3VsQVE9PQo=",
+      "url": "https://github.com/sk1h4ck/romm-launcher-releases/releases/download/v0.19.0-beta.10/RomM.Launcher_aarch64.app.tar.gz"
     },
     "darwin-aarch64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQThXczNJUlB0Ky8xYUJRNUV1UUpUK0VNTTJ5VUFMUGZPeHJBR1EvWlkrS1Y2U3ljOHdGRjRhSTU2ZmUwWGhzajloMjFOU3hxKzhhOXUxQW9oRnFxU0RQVEtBSFdTbkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDcwMTg4CWZpbGU6Um9tTSBMYXVuY2hlci5hcHAudGFyLmd6CXZlcnNpb246MC4xOS4wLWJldGEuOQp2enZpNUpXeE5UZmFOMjhDdmZPdnY5WVhWaHMrakhIZWdiSVpmcFZjTzJwSXpFZ3lSdVRyM0xKU1NNUUFjRWQwMTFGbXB6akE1V3JWaVpBWHd6V0hDUT09Cg==",
-      "url": "https://github.com/sk1h4ck/romm-launcher-releases/releases/download/v0.19.0-beta.9/RomM.Launcher_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQThXczNJUlB0KzRFSFRJaFJUYS9yTHRxQkozcGlWOUpCSTZvZ1pTZzY0U0ZPTldlMzZWOGVHTVY1S0pxcGZYQ0w3Q09TcVlhNlNZd2VNOUUydjkwMUZiYyt2SU5MOXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTk5NTEyCWZpbGU6Um9tTSBMYXVuY2hlci5hcHAudGFyLmd6CXZlcnNpb246MC4xOS4wLWJldGEuMTAKaWt2R0s0R0l3Vll3ODdCVWY4UHdwL3EvdDd2M2QrTDYzSmFGMmJjaWROOVFOdU4reVYrQ1hZSktJVEoxUmZ0Q1hkTnM0QnJnQTd0UkJxdncva3VsQVE9PQo=",
+      "url": "https://github.com/sk1h4ck/romm-launcher-releases/releases/download/v0.19.0-beta.10/RomM.Launcher_aarch64.app.tar.gz"
     },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQThXczNJUlB0Ky9MTmxGaWI3ME5GV0x1K0RoTERZZm43QWRvTWszc29NVTNrc0p0OWcycExxcFRUUXYzR21MczhNdXc0UCt4Tm4wSWIxUlVjRC85VUV0M1Q3RzkvRUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDcwNTg3CWZpbGU6Um9tTSBMYXVuY2hlcl8wLjE5LjAtYmV0YS45X2FtZDY0LkFwcEltYWdlCXZlcnNpb246MC4xOS4wLWJldGEuOQo0Y2JRcW1sdFJMZzZLSW1BbUc5TkpvZHF6VmhVcEtIWDkvMXVMcFI2ZUJ4RHpJZTYrTTN6YjRIQzIxVHE5NTdmd1hYbkV4aGtKby9PcVdOWGxpcVhBUT09Cg==",
-      "url": "https://github.com/sk1h4ck/romm-launcher-releases/releases/download/v0.19.0-beta.9/RomM.Launcher_0.19.0-beta.9_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQThXczNJUlB0K3c0Mi8wWWxxNnl3Z2ltQjNjQVBBSlBERWhidFgwdVdtZjJsaEZMNm0ycTI2SldYbm1sbkpQMkxzRFB0SS8vRjRpVllJMncwTmQ4bTIzL1c0UGtiL1FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTk5ODk0CWZpbGU6Um9tTSBMYXVuY2hlcl8wLjE5LjAtYmV0YS4xMF9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMTkuMC1iZXRhLjEwCkQ5eW9RN0NXR1l5b293ZERVWXcwNThycWZUVW5VbXp5TVh6amx2c3drbjBJOURSbFlYQmpOWmRiMGpPdHFGbGtQRjNTVzJhNU54MjMxblZweHROWkNRPT0K",
+      "url": "https://github.com/sk1h4ck/romm-launcher-releases/releases/download/v0.19.0-beta.10/RomM.Launcher_0.19.0-beta.10_amd64.AppImage"
     },
     "linux-x86_64-appimage": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQThXczNJUlB0Ky9MTmxGaWI3ME5GV0x1K0RoTERZZm43QWRvTWszc29NVTNrc0p0OWcycExxcFRUUXYzR21MczhNdXc0UCt4Tm4wSWIxUlVjRC85VUV0M1Q3RzkvRUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDcwNTg3CWZpbGU6Um9tTSBMYXVuY2hlcl8wLjE5LjAtYmV0YS45X2FtZDY0LkFwcEltYWdlCXZlcnNpb246MC4xOS4wLWJldGEuOQo0Y2JRcW1sdFJMZzZLSW1BbUc5TkpvZHF6VmhVcEtIWDkvMXVMcFI2ZUJ4RHpJZTYrTTN6YjRIQzIxVHE5NTdmd1hYbkV4aGtKby9PcVdOWGxpcVhBUT09Cg==",
-      "url": "https://github.com/sk1h4ck/romm-launcher-releases/releases/download/v0.19.0-beta.9/RomM.Launcher_0.19.0-beta.9_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQThXczNJUlB0K3c0Mi8wWWxxNnl3Z2ltQjNjQVBBSlBERWhidFgwdVdtZjJsaEZMNm0ycTI2SldYbm1sbkpQMkxzRFB0SS8vRjRpVllJMncwTmQ4bTIzL1c0UGtiL1FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTk5ODk0CWZpbGU6Um9tTSBMYXVuY2hlcl8wLjE5LjAtYmV0YS4xMF9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMTkuMC1iZXRhLjEwCkQ5eW9RN0NXR1l5b293ZERVWXcwNThycWZUVW5VbXp5TVh6amx2c3drbjBJOURSbFlYQmpOWmRiMGpPdHFGbGtQRjNTVzJhNU54MjMxblZweHROWkNRPT0K",
+      "url": "https://github.com/sk1h4ck/romm-launcher-releases/releases/download/v0.19.0-beta.10/RomM.Launcher_0.19.0-beta.10_amd64.AppImage"
     },
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQThXczNJUlB0KzZsQUFiRFEwRDVPMUwxbHNYRGNUakg5a04xZytDR3VrY3hYVkNza3k3ZUdzUVBiTFN5VWV4YVBsZnpCWmk4c1NDQnhOcU8rL0lQa1VzWUtUTytMSndFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDcwNTg3CWZpbGU6Um9tTSBMYXVuY2hlcl8wLjE5LjAtYmV0YS45X2FtZDY0LmRlYgl2ZXJzaW9uOjAuMTkuMC1iZXRhLjkKWktKWVNQNmtzeS9rZlpDalJ6Q2RkY3B2QVlEaVI4UmZ0ZEVScnVMQ0x1Nnc4S3ZDNVNUQmZFZkltZHpkSmFaODQ0K1NnWkxKMmk1N1V6R0hyZ255RHc9PQo=",
-      "url": "https://github.com/sk1h4ck/romm-launcher-releases/releases/download/v0.19.0-beta.9/RomM.Launcher_0.19.0-beta.9_amd64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQThXczNJUlB0KzlvckRwNGRQYS93MThkSDNpVFMxNnptT3l6Y0NIWUZFcHNWL0RhbnlYSVpxZlBHdDVZVldBSlBEeWZRRHY4a21lcGtIQWRhZXVsbU1hTnYrQ1ArS1FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTk5ODk0CWZpbGU6Um9tTSBMYXVuY2hlcl8wLjE5LjAtYmV0YS4xMF9hbWQ2NC5kZWIJdmVyc2lvbjowLjE5LjAtYmV0YS4xMApJK2lzakdoNWY0bVR5bjg1dkd0Y00vQURTRm5DSXJXRVlua1VaYTh6NlVScWNnak9JMnZ3L2pnRENVTUdYNXoyOFBzQzNMUG5NMjJJa2UvUnBaTjdCQT09Cg==",
+      "url": "https://github.com/sk1h4ck/romm-launcher-releases/releases/download/v0.19.0-beta.10/RomM.Launcher_0.19.0-beta.10_amd64.deb"
     }
   }
 }
